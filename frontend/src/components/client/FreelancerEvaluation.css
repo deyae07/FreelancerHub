@@ -1,0 +1,43 @@
+/* styles de base */
+.container {
+    max-width: 800px;
+  }
+  
+  .card {
+    border-radius: 8px;
+  }
+  
+  /* Avatar personnalisé */
+  .avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #0d6efd;
+    color: white;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 10px;
+    font-weight: bold;
+  }
+  
+  /* Animation des boutons */
+  .btn {
+    transition: all 0.3s ease;
+  }
+  
+  .btn:hover {
+    transform: translateY(-2px);
+  }
+  
+  /* Responsive */
+  @media (max-width: 576px) {
+    .d-flex {
+      flex-direction: column;
+      gap: 10px !important;
+    }
+    
+    .btn {
+      width: 100%;
+    }
+  }
